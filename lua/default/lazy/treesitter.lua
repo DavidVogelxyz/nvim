@@ -51,6 +51,7 @@ return {
                 "javascript",
                 "jsdoc",
                 "lua",
+                "markdown",
                 "python",
                 "query",
                 "rust",
